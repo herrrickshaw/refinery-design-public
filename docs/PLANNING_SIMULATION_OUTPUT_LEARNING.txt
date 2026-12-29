@@ -1,0 +1,124 @@
+Price-path simulation under calibrated decks; deck shape and crack/sour volatilities are ILLUSTRATIVE - UNSOURCED (shape only, not fitted to data)
+
+   shock and learning-forecast statistics (normal): 16/16 checks passed (forecast unbiased; error variance cut by phi^2)
+   shock and learning-forecast statistics (stress): 16/16 checks passed (forecast unbiased; error variance cut by phi^2)
+   calibrated 9 decks (reference GRM equals target to 1e-9 for each)
+
+  [PASS] forecast plans pass every plan check: 0 (tol 0)
+  [PASS] re-pricing a plan at its own forecast reproduces its objective: 0 (tol 1e-06)
+  [PASS] pathwise ordering S3 >= S2 >= S1 and S3 >= S2L >= S1L on every month of every path: 0 (tol 0)
+  [PASS] mean reference GRM equals the calibration target (prices are mean-one and GRM is linear in them): 1.51 (tol 5) within 4 standard errors
+  [PASS] learning does not lower mean net margin (S1L plan+learning vs S1 plan): 0 (tol -0) statistical: within 3 standard errors
+  [PASS] learning does not lower mean net margin (S2L plan+learning+recourse vs S2 plan+recourse): 0 (tol -0) statistical: within 3 standard errors
+  [PASS] zero shocks: all strategies equal the forecast plan: 2.13e-14 (tol 1e-06)
+  [PASS] zero shocks: the reference GRM equals the calibration target: 3.55e-14 (tol 1e-09)
+  [PASS] same seed reproduces identical paths and results
+
+ HPCL/q2_fy2026_27  (GRM target 32.15, 3 months, 10 paths, 0s)   USD/bbl crude
+   production-basis GRM:            mean    std     P5    P95  CVaR5%
+     S0 reference                  33.66   4.00  28.33  39.78   26.66
+     S1 plan                       39.23   4.02  33.59  45.48   33.02
+     S2 plan+recourse              39.23   4.02  33.59  45.48   33.02
+     S1L plan+learning             39.23   4.02  33.59  45.48   33.02
+     S2L plan+learning+recourse            39.23   4.02  33.59  45.48   33.02
+     S3 foresight                  39.25   3.99  33.68  45.48   33.02
+   net margin (after hydrotreating, imports):
+     S1 plan                       38.79   4.02  33.15  45.04   32.58
+     S2 plan+recourse              38.79   4.02  33.15  45.04   32.58
+     S1L plan+learning             38.79   4.02  33.15  45.04   32.58
+     S2L plan+learning+recourse            38.79   4.02  33.15  45.04   32.58
+     S3 foresight                  38.80   4.00  33.22  45.04   32.58
+   forecast plan over the reference slate, GRM basis: +5.57 +/- 0.29  (reference has no sulfur limit or availability cap, and a different crude slate)
+   value of LEARNING: plan +0.000 +/- 0.000, plan+recourse +0.000 +/- 0.000
+   recourse (static / learning): -0.000 / -0.000   foresight left on crude, S3 over S2 (static / after learning): +0.016 +/- 0.015 / +0.016 +/- 0.015
+   crude slate differs from the plan in 10% of path-months (static) / 10% (learning forecast)
+
+
+ HPCL/fy2025_26  (GRM target 8.79, 12 months, 200 paths, 37s)   USD/bbl crude
+   production-basis GRM:            mean    std     P5    P95  CVaR5%
+     S0 reference                   8.63   1.50   6.56  11.37    5.95
+     S1 plan                       10.89   1.69   8.38  13.68    7.88
+     S2 plan+recourse              10.89   1.69   8.38  13.68    7.88
+     S1L plan+learning             10.99   1.65   8.67  13.71    8.13
+     S2L plan+learning+recourse            10.99   1.65   8.67  13.71    8.13
+     S3 foresight                  11.15   1.59   8.95  13.80    8.40
+   net margin (after hydrotreating, imports):
+     S1 plan                       10.44   1.69   7.93  13.23    7.43
+     S2 plan+recourse              10.44   1.69   7.93  13.23    7.43
+     S1L plan+learning             10.52   1.65   8.19  13.25    7.65
+     S2L plan+learning+recourse            10.52   1.65   8.19  13.25    7.65
+     S3 foresight                  10.66   1.60   8.44  13.29    7.88
+   forecast plan over the reference slate, GRM basis: +2.26 +/- 0.03  (reference has no sulfur limit or availability cap, and a different crude slate)
+   value of LEARNING: plan +0.084 +/- 0.006, plan+recourse +0.084 +/- 0.006
+   recourse (static / learning): -0.000 / -0.000   foresight left on crude, S3 over S2 (static / after learning): +0.220 +/- 0.009 / +0.136 +/- 0.005
+   crude slate differs from the plan in 50% of path-months (static) / 55% (learning forecast)
+
+ HPCL/q2_fy2026_27  (GRM target 32.15, 3 months, 200 paths, 9s)   USD/bbl crude
+   production-basis GRM:            mean    std     P5    P95  CVaR5%
+     S0 reference                  32.48   6.91  21.78  44.95   19.57
+     S1 plan                       38.16   7.28  26.62  50.47   25.14
+     S2 plan+recourse              38.16   7.28  26.62  50.47   25.14
+     S1L plan+learning             38.16   7.28  26.62  50.47   25.14
+     S2L plan+learning+recourse            38.16   7.28  26.62  50.47   25.14
+     S3 foresight                  38.17   7.27  26.71  50.47   25.15
+   net margin (after hydrotreating, imports):
+     S1 plan                       37.72   7.28  26.18  50.03   24.70
+     S2 plan+recourse              37.72   7.28  26.18  50.03   24.70
+     S1L plan+learning             37.72   7.28  26.18  50.03   24.70
+     S2L plan+learning+recourse            37.72   7.28  26.18  50.03   24.70
+     S3 foresight                  37.72   7.27  26.23  50.03   24.71
+   forecast plan over the reference slate, GRM basis: +5.68 +/- 0.06  (reference has no sulfur limit or availability cap, and a different crude slate)
+   value of LEARNING: plan -0.000 +/- 0.000, plan+recourse +0.000 +/- 0.000
+   recourse (static / learning): +0.000 / +0.000   foresight left on crude, S3 over S2 (static / after learning): +0.006 +/- 0.002 / +0.006 +/- 0.002
+   crude slate differs from the plan in 9% of path-months (static) / 9% (learning forecast)
+
+ HPCL/h1_fy2026_27  (GRM target 27.89, 6 months, 200 paths, 19s)   USD/bbl crude
+   production-basis GRM:            mean    std     P5    P95  CVaR5%
+     S0 reference                  28.12   5.15  20.97  36.84   19.17
+     S1 plan                       33.62   5.53  26.12  43.18   24.40
+     S2 plan+recourse              33.62   5.53  26.12  43.18   24.40
+     S1L plan+learning             33.62   5.53  26.13  43.18   24.40
+     S2L plan+learning+recourse            33.62   5.53  26.13  43.18   24.40
+     S3 foresight                  33.63   5.53  26.13  43.18   24.41
+   net margin (after hydrotreating, imports):
+     S1 plan                       33.17   5.53  25.67  42.73   23.95
+     S2 plan+recourse              33.17   5.53  25.67  42.73   23.95
+     S1L plan+learning             33.17   5.53  25.68  42.73   23.95
+     S2L plan+learning+recourse            33.17   5.53  25.68  42.73   23.95
+     S3 foresight                  33.18   5.53  25.69  42.73   23.97
+   forecast plan over the reference slate, GRM basis: +5.50 +/- 0.05  (reference has no sulfur limit or availability cap, and a different crude slate)
+   value of LEARNING: plan +0.000 +/- 0.000, plan+recourse +0.000 +/- 0.000
+   recourse (static / learning): -0.000 / -0.000   foresight left on crude, S3 over S2 (static / after learning): +0.007 +/- 0.002 / +0.007 +/- 0.002
+   crude slate differs from the plan in 11% of path-months (static) / 10% (learning forecast)
+
+   across refiners: net margin mean S1 plan / S1L plan+learning / S3 foresight, value of learning, foresight left after learning:
+     BPCL/fy2025_26           13.72 /   13.73 /   13.83   learning +0.012 +/- 0.002   foresight left +0.102 +/- 0.006
+     HPCL/fy2025_26           10.44 /   10.52 /   10.66   learning +0.084 +/- 0.006   foresight left +0.136 +/- 0.005
+     CPCL/fy2025_26           10.98 /   11.05 /   11.19   learning +0.060 +/- 0.005   foresight left +0.141 +/- 0.006
+     BPCL/q2_fy2026_27        38.14 /   38.14 /   38.15   learning -0.000 +/- 0.000   foresight left +0.006 +/- 0.002
+     HPCL/q2_fy2026_27        37.72 /   37.72 /   37.72   learning -0.000 +/- 0.000   foresight left +0.006 +/- 0.002
+     CPCL/q2_fy2026_27        24.54 /   24.54 /   24.55   learning -0.000 +/- 0.000   foresight left +0.013 +/- 0.003
+     BPCL/h1_fy2026_27        43.29 /   43.29 /   43.29   learning +0.000 +/- 0.000   foresight left +0.005 +/- 0.001
+     HPCL/h1_fy2026_27        33.17 /   33.17 /   33.18   learning +0.000 +/- 0.000   foresight left +0.007 +/- 0.002
+     CPCL/h1_fy2026_27        17.96 /   17.96 /   17.99   learning +0.001 +/- 0.000   foresight left +0.030 +/- 0.004
+
+
+   regime               vol x  HDT x   learning S1L-S1       recourse S2L-S1L      foresight left S3-S2L   slate changed
+   HPCL/fy2025_26         0.5    1.0     +0.029 +/- 0.005     -0.000 +/- 0.000     +0.073 +/- 0.007      40%
+   HPCL/fy2025_26         1.0    1.0     +0.095 +/- 0.010     -0.000 +/- 0.000     +0.146 +/- 0.011      57%
+   HPCL/fy2025_26         2.0    1.0     +0.229 +/- 0.022     +0.000 +/- 0.000     +0.438 +/- 0.031      72%
+   HPCL/fy2025_26         4.0    1.0     +0.621 +/- 0.099     +0.008 +/- 0.001     +1.394 +/- 0.119      85%
+   HPCL/fy2025_26         0.5    1.2     +0.000 +/- 0.000     +0.002 +/- 0.000     +0.000 +/- 0.000       0%
+   HPCL/fy2025_26         1.0    1.2     +0.003 +/- 0.001     +0.006 +/- 0.001     +0.038 +/- 0.009       8%
+   HPCL/fy2025_26         2.0    1.2     +0.045 +/- 0.013     +0.025 +/- 0.002     +0.402 +/- 0.034      34%
+   HPCL/fy2025_26         4.0    1.2     +0.466 +/- 0.091     +0.068 +/- 0.009     +1.334 +/- 0.121      60%
+   HPCL/h1_fy2026_27      0.5    1.0     +0.000 +/- 0.000     +0.000 +/- 0.000     +0.000 +/- 0.000       1%
+   HPCL/h1_fy2026_27      1.0    1.0     -0.000 +/- 0.000     -0.000 +/- 0.000     +0.012 +/- 0.006      13%
+   HPCL/h1_fy2026_27      2.0    1.0     +0.005 +/- 0.007     +0.000 +/- 0.000     +0.247 +/- 0.035      51%
+   HPCL/h1_fy2026_27      4.0    1.0     +0.203 +/- 0.085     +0.027 +/- 0.010     +1.685 +/- 0.187      82%
+   HPCL/h1_fy2026_27      0.5    1.2     +0.000 +/- 0.000     +0.007 +/- 0.001     +0.000 +/- 0.000       0%
+   HPCL/h1_fy2026_27      1.0    1.2     +0.006 +/- 0.002     +0.027 +/- 0.003     +0.000 +/- 0.000       0%
+   HPCL/h1_fy2026_27      2.0    1.2     +0.028 +/- 0.012     +0.083 +/- 0.010     +0.130 +/- 0.027      14%
+   HPCL/h1_fy2026_27      4.0    1.2     +0.214 +/- 0.082     +0.202 +/- 0.029     +1.417 +/- 0.187      50%
+
+Simulation done in 343s.

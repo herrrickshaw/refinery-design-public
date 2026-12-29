@@ -1,0 +1,116 @@
+
+[1 SAMPLE] HPCL FY2025-26 deck only
+
+ sample HPCL/fy2025_26   base margin 771.5 USD MM/yr
+   lever                                                      gain MM/yr             added  affordable MM  (+19% overrun)  USD per added unit
+   Hydrotreating +20%                                              21.93         2,136 t/d          163.8           137.6   76,677 per t/d
+   Product tanks (10 days, cyclic stock)                           11.34  396,222 t of tank           84.7            71.2   214 per t of tank
+   Crude distillation +5%                                           4.43         10 kbbl/d           33.1            27.8   3,309 per bbl/d
+   Crude availability x1.33 (60% -> 80% of CDU per grade)           1.18                 -            8.8             7.4   n/a (no plant)
+   FCC feed +10%                                                    0.00           798 t/d            0.0             0.0   0 per t/d
+   Coker feed +10%                                                  0.00           499 t/d            0.0             0.0   0 per t/d
+   [PASS] sample: 'Hydrotreating +20%' never lowers margin: 21.9
+   [PASS] sample: 'FCC feed +10%' never lowers margin: 0
+   [PASS] sample: 'Coker feed +10%' never lowers margin: 0
+   [PASS] sample: 'Crude distillation +5%' never lowers margin: 4.43
+   [PASS] sample: 'Crude availability x1.33 (60% -> 80% of CDU per grade)' never lowers margin: 1.18
+   [PASS] sample: 'Product tanks (10 days, cyclic stock)' never lowers margin: 11.3
+   [PASS] sample: factor 1.0 reproduces the base margin: 0
+   [PASS] sample: HDT value concave (gain 1.2 <= 2 x gain 1.1 and 1.4 <= 2 x gain 1.2, monotone): 21.9
+   sample took 3.4s
+
+[2 SCALE] every calibrated deck
+[decks] ##------------------ 1/9  11% elapsed 0.7s ETA 5.6s  BPCL/fy2025_26
+[decks] ####---------------- 2/9  22% elapsed 1.5s ETA 5.4s  HPCL/fy2025_26
+[decks] #######------------- 3/9  33% elapsed 2.4s ETA 4.8s  CPCL/fy2025_26
+[decks] #########----------- 4/9  44% elapsed 2.5s ETA 3.2s  BPCL/q2_fy2026_27
+[decks] ###########--------- 5/9  56% elapsed 2.7s ETA 2.1s  HPCL/q2_fy2026_27
+[decks] #############------- 6/9  67% elapsed 2.8s ETA 1.4s  CPCL/q2_fy2026_27
+[decks] ################---- 7/9  78% elapsed 3.0s ETA 0.9s  BPCL/h1_fy2026_27
+[decks] ##################-- 8/9  89% elapsed 3.2s ETA 0.4s  HPCL/h1_fy2026_27
+[decks] #################### 9/9 100% elapsed 3.5s ETA 0.0s  CPCL/h1_fy2026_27
+
+ BPCL/fy2025_26   base margin 1,012.9 USD MM/yr
+   lever                                                      gain MM/yr             added  affordable MM  (+19% overrun)  USD per added unit
+   Hydrotreating +20%                                              25.11         2,136 t/d          187.6           157.6   87,825 per t/d
+   Product tanks (10 days, cyclic stock)                           15.42  396,222 t of tank          115.1            96.8   291 per t of tank
+   Crude distillation +5%                                          13.53         10 kbbl/d          101.1            84.9   10,107 per bbl/d
+   Crude availability x1.33 (60% -> 80% of CDU per grade)           1.53                 -           11.4             9.6   n/a (no plant)
+   FCC feed +10%                                                    0.00           798 t/d            0.0             0.0   0 per t/d
+   Coker feed +10%                                                  0.00           499 t/d            0.0             0.0   0 per t/d
+
+ HPCL/fy2025_26   base margin 771.5 USD MM/yr
+   lever                                                      gain MM/yr             added  affordable MM  (+19% overrun)  USD per added unit
+   Hydrotreating +20%                                              21.93         2,136 t/d          163.8           137.6   76,677 per t/d
+   Product tanks (10 days, cyclic stock)                           11.34  396,222 t of tank           84.7            71.2   214 per t of tank
+   Crude distillation +5%                                           4.43         10 kbbl/d           33.1            27.8   3,309 per bbl/d
+   Crude availability x1.33 (60% -> 80% of CDU per grade)           1.18                 -            8.8             7.4   n/a (no plant)
+   FCC feed +10%                                                    0.00           798 t/d            0.0             0.0   0 per t/d
+   Coker feed +10%                                                  0.00           499 t/d            0.0             0.0   0 per t/d
+
+ CPCL/fy2025_26   base margin 811.6 USD MM/yr
+   lever                                                      gain MM/yr             added  affordable MM  (+19% overrun)  USD per added unit
+   Hydrotreating +20%                                              22.44         2,136 t/d          167.7           140.9   78,488 per t/d
+   Product tanks (10 days, cyclic stock)                           12.01  396,222 t of tank           89.7            75.4   226 per t of tank
+   Crude distillation +5%                                           5.94         10 kbbl/d           44.4            37.3   4,438 per bbl/d
+   Crude availability x1.33 (60% -> 80% of CDU per grade)           1.24                 -            9.3             7.8   n/a (no plant)
+   Coker feed +10%                                                  0.00           499 t/d            0.0             0.0   0 per t/d
+   FCC feed +10%                                                   -0.00           798 t/d           -0.0            -0.0   -0 per t/d
+
+ BPCL/q2_fy2026_27   base margin 2,764.5 USD MM/yr
+   lever                                                      gain MM/yr             added  affordable MM  (+19% overrun)  USD per added unit
+   Product tanks (10 days, cyclic stock)                          290.46  396,222 t of tank         2169.6          1823.2   5,476 per t of tank
+   Crude distillation +5%                                          88.17         10 kbbl/d          658.6           553.4   65,860 per bbl/d
+   Hydrotreating +20%                                              30.02         2,136 t/d          224.2           188.4   104,974 per t/d
+   Crude availability x1.33 (60% -> 80% of CDU per grade)           3.10                 -           23.2            19.5   n/a (no plant)
+   FCC feed +10%                                                    0.00           798 t/d            0.0             0.0   0 per t/d
+   Coker feed +10%                                                  0.00           499 t/d            0.0             0.0   0 per t/d
+
+ HPCL/q2_fy2026_27   base margin 2,733.6 USD MM/yr
+   lever                                                      gain MM/yr             added  affordable MM  (+19% overrun)  USD per added unit
+   Product tanks (10 days, cyclic stock)                          290.59  396,222 t of tank         2170.6          1824.0   5,478 per t of tank
+   Crude distillation +5%                                          86.94         10 kbbl/d          649.4           545.7   64,942 per bbl/d
+   Hydrotreating +20%                                              29.83         2,136 t/d          222.8           187.3   104,326 per t/d
+   Crude availability x1.33 (60% -> 80% of CDU per grade)           3.09                 -           23.0            19.4   n/a (no plant)
+   FCC feed +10%                                                    0.00           798 t/d            0.0             0.0   0 per t/d
+   Coker feed +10%                                                  0.00           499 t/d            0.0             0.0   0 per t/d
+
+ CPCL/q2_fy2026_27   base margin 1,779.9 USD MM/yr
+   lever                                                      gain MM/yr             added  affordable MM  (+19% overrun)  USD per added unit
+   Product tanks (10 days, cyclic stock)                          294.75  396,222 t of tank         2201.6          1850.1   5,556 per t of tank
+   Crude distillation +5%                                          48.98         10 kbbl/d          365.9           307.5   36,588 per bbl/d
+   Hydrotreating +20%                                              24.10         2,136 t/d          180.0           151.3   84,292 per t/d
+   Crude availability x1.33 (60% -> 80% of CDU per grade)           2.50                 -           18.7            15.7   n/a (no plant)
+   FCC feed +10%                                                    0.00           798 t/d            0.0             0.0   0 per t/d
+   Coker feed +10%                                                  0.00           499 t/d            0.0             0.0   0 per t/d
+
+ BPCL/h1_fy2026_27   base margin 3,135.6 USD MM/yr
+   lever                                                      gain MM/yr             added  affordable MM  (+19% overrun)  USD per added unit
+   Product tanks (10 days, cyclic stock)                          190.58  396,222 t of tank         1423.6          1196.3   3,593 per t of tank
+   Crude distillation +5%                                         100.43         10 kbbl/d          750.2           630.4   75,019 per bbl/d
+   Hydrotreating +20%                                              34.44         2,136 t/d          257.3           216.2   120,442 per t/d
+   Crude availability x1.33 (60% -> 80% of CDU per grade)           3.74                 -           28.0            23.5   n/a (no plant)
+   FCC feed +10%                                                    0.00           798 t/d            0.0             0.0   0 per t/d
+   Coker feed +10%                                                  0.00           499 t/d            0.0             0.0   0 per t/d
+
+ HPCL/h1_fy2026_27   base margin 2,402.0 USD MM/yr
+   lever                                                      gain MM/yr             added  affordable MM  (+19% overrun)  USD per added unit
+   Product tanks (10 days, cyclic stock)                          187.11  396,222 t of tank         1397.6          1174.5   3,527 per t of tank
+   Crude distillation +5%                                          71.78         10 kbbl/d          536.2           450.6   53,617 per bbl/d
+   Hydrotreating +20%                                              29.38         2,136 t/d          219.4           184.4   102,737 per t/d
+   Crude availability x1.33 (60% -> 80% of CDU per grade)           3.22                 -           24.1            20.2   n/a (no plant)
+   FCC feed +10%                                                    0.00           798 t/d            0.0             0.0   0 per t/d
+   Coker feed +10%                                                  0.00           499 t/d            0.0             0.0   0 per t/d
+
+ CPCL/h1_fy2026_27   base margin 1,298.8 USD MM/yr
+   lever                                                      gain MM/yr             added  affordable MM  (+19% overrun)  USD per added unit
+   Product tanks (10 days, cyclic stock)                          182.77  396,222 t of tank         1365.2          1147.2   3,445 per t of tank
+   Crude distillation +5%                                          28.69         10 kbbl/d          214.3           180.1   21,432 per bbl/d
+   Hydrotreating +20%                                              21.86         2,136 t/d          163.3           137.2   76,436 per t/d
+   Crude availability x1.33 (60% -> 80% of CDU per grade)           2.47                 -           18.4            15.5   n/a (no plant)
+   FCC feed +10%                                                    0.00           798 t/d            0.0             0.0   0 per t/d
+   Coker feed +10%                                                  0.00           499 t/d            0.0             0.0   0 per t/d
+
+ consistency: 72/72 checks passed
+
+Done in 7.0s.

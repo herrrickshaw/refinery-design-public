@@ -1,0 +1,42 @@
+unit_type,label,category,default_unit
+ALKYLATION,Alkylates production,upgrading,bbl/d
+AROMATICS,Aromatics production,upgrading,bbl/d
+ASPHALT,Asphalt and road oil production,other products,bbl/d
+CDU,"Atmospheric crude distillation, total operable",distillation,bbl/d
+CDU_IDLE,"Atmospheric crude distillation, idle",distillation,bbl/d
+CDU_OPERATING,"Atmospheric crude distillation, operating",distillation,bbl/d
+CDU_T,Atmospheric crude distillation (tonnes per year),distillation,t/yr
+COKER_DELAYED,Delayed coking,conversion,bbl/d
+COKER_FLUID,Fluid coking,conversion,bbl/d
+FCC,"Catalytic cracking, fresh feed",conversion,bbl/d
+FCC_GENERIC,Catalytic cracking unit capacity as published (feed basis not stated),conversion,t/yr
+FCC_INDIA,"Catalytic cracking (any type: FCC, RFCC, INDMAX, PFCC)",conversion,t/yr
+FCC_RECYCLE,"Catalytic cracking, recycled feed",conversion,bbl/d
+HCU_DISTILLATE,"Catalytic hydrocracking, distillate",conversion,bbl/d
+HCU_GASOIL,"Catalytic hydrocracking, gas oil",conversion,bbl/d
+HCU_RESID,"Catalytic hydrocracking, residual",conversion,bbl/d
+HDS_DIESEL,"Desulfurisation, diesel fuel",treating,bbl/d
+HDS_DIESEL_T,Diesel hydrotreating,treating,t/yr
+HDS_GASOLINE,"Desulfurisation, gasoline",treating,bbl/d
+HDS_HEAVY_GASOIL,"Desulfurisation, heavy gas oil",treating,bbl/d
+HDS_KERO_JET,"Desulfurisation, kerosene and jet",treating,bbl/d
+HDS_NAPHTHA,"Desulfurisation, naphtha / reformer feed",treating,bbl/d
+HDS_NAPHTHA_T,Naphtha hydrotreating,treating,t/yr
+HDS_OTHER,"Desulfurisation, other",treating,bbl/d
+HDS_OTHER_DISTILLATE,"Desulfurisation, other distillate",treating,bbl/d
+HDS_RESID,"Desulfurisation, residual",treating,bbl/d
+HDS_VGO,VGO hydrotreating,treating,t/yr
+HYDROGEN,Hydrogen production,utilities,MMcf/d
+ISOMERIZATION_C4,"Isomerisation, isobutane",upgrading,bbl/d
+ISOMERIZATION_C5C6,"Isomerisation, isopentane / isohexane",upgrading,bbl/d
+LUBES,Lubricants production,other products,bbl/d
+PETCOKE_MARKET,Marketable petroleum coke production,other products,bbl/d
+REFORMER_HP,"Catalytic reforming, high pressure",upgrading,bbl/d
+REFORMER_LP,"Catalytic reforming, low pressure",upgrading,bbl/d
+REFORMER_T,Catalytic reforming (tonnes per year),upgrading,t/yr
+SDA,Fuels solvent deasphalting,conversion,bbl/d
+SULFUR,Sulfur recovery,utilities,short tons/d
+THERMAL_COKER_T,Coker / thermal conversion (feed basis as published),conversion,t/yr
+THERMAL_OTHER,Other thermal cracking (incl. gas oil),conversion,bbl/d
+VDU,Vacuum distillation,distillation,bbl/d
+VISBREAKER,Visbreaking,conversion,bbl/d

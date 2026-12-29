@@ -1,0 +1,86 @@
+
+[1 SAMPLE] HPCL FY2025-26
+
+ sample HPCL/fy2025_26   unconstrained margin 771.5 USD MM/yr; the optimum wants 31.9 t S/day at its peak month
+   tightness limit tS/d margin lost  | gain MM/yr: train +10%  PZ-MDEA Sulfinol-M | first-fill solvent MM (loading 0.2-0.4)  payback, months (PZ / sulfolane)
+         1.0       31.9        -0.0  |                  -0.0     -0.0       -0.0 | PZ 1.4-4.0, sulfolane 0.8-1.8   n/a / n/a  (worst-case fill)
+         0.9       28.7        18.0  |                  16.8     18.0       18.0 | PZ 1.3-3.6, sulfolane 0.7-1.6   2.4 / 1.1  (worst-case fill)
+         0.8       25.5        37.9  |                  16.0     37.9       37.9 | PZ 1.2-3.2, sulfolane 0.6-1.4   1.0 / 0.4  (worst-case fill)
+         0.7       22.3        58.6  |                  14.5     40.1       58.6 | PZ 1.0-2.8, sulfolane 0.5-1.2   0.8 / 0.3  (worst-case fill)
+
+[2 SCALE] every calibrated deck
+[decks] ##------------------ 1/9  11% elapsed 1.3s ETA 10.0s  BPCL/fy2025_26
+
+ BPCL/fy2025_26   unconstrained margin 1,012.9 USD MM/yr; the optimum wants 31.9 t S/day at its peak month
+   tightness limit tS/d margin lost  | gain MM/yr: train +10%  PZ-MDEA Sulfinol-M | first-fill solvent MM (loading 0.2-0.4)  payback, months (PZ / sulfolane)
+         1.0       31.9        -0.0  |                  -0.0     -0.0       -0.0 | PZ 1.4-4.0, sulfolane 0.8-1.8   n/a / n/a  (worst-case fill)
+         0.9       28.7        18.5  |                  17.4     18.5       18.5 | PZ 1.3-3.6, sulfolane 0.7-1.6   2.3 / 1.0  (worst-case fill)
+         0.8       25.5        39.8  |                  17.2     39.8       39.8 | PZ 1.2-3.2, sulfolane 0.6-1.4   1.0 / 0.4  (worst-case fill)
+         0.7       22.3        62.4  |                  15.8     43.4       62.4 | PZ 1.0-2.8, sulfolane 0.5-1.2   0.8 / 0.2  (worst-case fill)
+[decks] ####---------------- 2/9  22% elapsed 2.3s ETA 8.2s  HPCL/fy2025_26
+
+ HPCL/fy2025_26   unconstrained margin 771.5 USD MM/yr; the optimum wants 31.9 t S/day at its peak month
+   tightness limit tS/d margin lost  | gain MM/yr: train +10%  PZ-MDEA Sulfinol-M | first-fill solvent MM (loading 0.2-0.4)  payback, months (PZ / sulfolane)
+         1.0       31.9        -0.0  |                  -0.0     -0.0       -0.0 | PZ 1.4-4.0, sulfolane 0.8-1.8   n/a / n/a  (worst-case fill)
+         0.9       28.7        18.0  |                  16.8     18.0       18.0 | PZ 1.3-3.6, sulfolane 0.7-1.6   2.4 / 1.1  (worst-case fill)
+         0.8       25.5        37.9  |                  16.0     37.9       37.9 | PZ 1.2-3.2, sulfolane 0.6-1.4   1.0 / 0.4  (worst-case fill)
+         0.7       22.3        58.6  |                  14.5     40.1       58.6 | PZ 1.0-2.8, sulfolane 0.5-1.2   0.8 / 0.3  (worst-case fill)
+[decks] #######------------- 3/9  33% elapsed 3.4s ETA 6.8s  CPCL/fy2025_26
+
+ CPCL/fy2025_26   unconstrained margin 811.6 USD MM/yr; the optimum wants 31.9 t S/day at its peak month
+   tightness limit tS/d margin lost  | gain MM/yr: train +10%  PZ-MDEA Sulfinol-M | first-fill solvent MM (loading 0.2-0.4)  payback, months (PZ / sulfolane)
+         1.0       31.9        -0.0  |                  -0.0     -0.0       -0.0 | PZ 1.4-4.0, sulfolane 0.8-1.8   n/a / n/a  (worst-case fill)
+         0.9       28.7        18.1  |                  16.9     18.1       18.1 | PZ 1.3-3.6, sulfolane 0.7-1.6   2.4 / 1.1  (worst-case fill)
+         0.8       25.5        38.2  |                  16.2     38.2       38.2 | PZ 1.2-3.2, sulfolane 0.6-1.4   1.0 / 0.4  (worst-case fill)
+         0.7       22.3        59.2  |                  14.7     40.7       59.2 | PZ 1.0-2.8, sulfolane 0.5-1.2   0.8 / 0.2  (worst-case fill)
+[decks] #########----------- 4/9  44% elapsed 3.6s ETA 4.5s  BPCL/q2_fy2026_27
+
+ BPCL/q2_fy2026_27   unconstrained margin 2,764.5 USD MM/yr; the optimum wants 31.9 t S/day at its peak month
+   tightness limit tS/d margin lost  | gain MM/yr: train +10%  PZ-MDEA Sulfinol-M | first-fill solvent MM (loading 0.2-0.4)  payback, months (PZ / sulfolane)
+         1.0       31.9        -0.0  |                  -0.0     -0.0       -0.0 | PZ 1.4-4.0, sulfolane 0.8-1.8   n/a / n/a  (worst-case fill)
+         0.9       28.7        26.8  |                  25.4     26.8       26.8 | PZ 1.3-3.6, sulfolane 0.7-1.6   1.6 / 0.7  (worst-case fill)
+         0.8       25.5        55.8  |                  23.2     55.8       55.8 | PZ 1.2-3.2, sulfolane 0.6-1.4   0.7 / 0.3  (worst-case fill)
+         0.7       22.3        84.8  |                  20.3     57.3       84.8 | PZ 1.0-2.8, sulfolane 0.5-1.2   0.6 / 0.2  (worst-case fill)
+[decks] ###########--------- 5/9  56% elapsed 3.8s ETA 3.1s  HPCL/q2_fy2026_27
+
+ HPCL/q2_fy2026_27   unconstrained margin 2,733.6 USD MM/yr; the optimum wants 31.9 t S/day at its peak month
+   tightness limit tS/d margin lost  | gain MM/yr: train +10%  PZ-MDEA Sulfinol-M | first-fill solvent MM (loading 0.2-0.4)  payback, months (PZ / sulfolane)
+         1.0       31.9        -0.0  |                  -0.0     -0.0       -0.0 | PZ 1.4-4.0, sulfolane 0.8-1.8   n/a / n/a  (worst-case fill)
+         0.9       28.7        26.6  |                  25.3     26.6       26.6 | PZ 1.3-3.6, sulfolane 0.7-1.6   1.6 / 0.7  (worst-case fill)
+         0.8       25.5        55.5  |                  23.1     55.5       55.5 | PZ 1.2-3.2, sulfolane 0.6-1.4   0.7 / 0.3  (worst-case fill)
+         0.7       22.3        84.3  |                  20.2     57.0       84.3 | PZ 1.0-2.8, sulfolane 0.5-1.2   0.6 / 0.2  (worst-case fill)
+[decks] #############------- 6/9  67% elapsed 4.1s ETA 2.0s  CPCL/q2_fy2026_27
+
+ CPCL/q2_fy2026_27   unconstrained margin 1,779.9 USD MM/yr; the optimum wants 31.9 t S/day at its peak month
+   tightness limit tS/d margin lost  | gain MM/yr: train +10%  PZ-MDEA Sulfinol-M | first-fill solvent MM (loading 0.2-0.4)  payback, months (PZ / sulfolane)
+         1.0       31.9        -0.0  |                  -0.0     -0.0       -0.0 | PZ 1.4-4.0, sulfolane 0.8-1.8   n/a / n/a  (worst-case fill)
+         0.9       28.7        21.8  |                  20.6     21.8       21.8 | PZ 1.3-3.6, sulfolane 0.7-1.6   2.0 / 0.9  (worst-case fill)
+         0.8       25.5        45.3  |                  18.8     45.3       45.3 | PZ 1.2-3.2, sulfolane 0.6-1.4   0.8 / 0.4  (worst-case fill)
+         0.7       22.3        68.8  |                  16.4     46.4       68.8 | PZ 1.0-2.8, sulfolane 0.5-1.2   0.7 / 0.2  (worst-case fill)
+[decks] ################---- 7/9  78% elapsed 4.4s ETA 1.3s  BPCL/h1_fy2026_27
+
+ BPCL/h1_fy2026_27   unconstrained margin 3,135.6 USD MM/yr; the optimum wants 31.9 t S/day at its peak month
+   tightness limit tS/d margin lost  | gain MM/yr: train +10%  PZ-MDEA Sulfinol-M | first-fill solvent MM (loading 0.2-0.4)  payback, months (PZ / sulfolane)
+         1.0       31.9        -0.0  |                  -0.0     -0.0       -0.0 | PZ 1.4-4.0, sulfolane 0.8-1.8   n/a / n/a  (worst-case fill)
+         0.9       28.7        28.9  |                  27.6     28.9       28.9 | PZ 1.3-3.6, sulfolane 0.7-1.6   1.5 / 0.7  (worst-case fill)
+         0.8       25.5        60.9  |                  25.7     60.9       60.9 | PZ 1.2-3.2, sulfolane 0.6-1.4   0.6 / 0.3  (worst-case fill)
+         0.7       22.3        93.5  |                  22.8     63.8       93.5 | PZ 1.0-2.8, sulfolane 0.5-1.2   0.5 / 0.2  (worst-case fill)
+[decks] ##################-- 8/9  89% elapsed 4.8s ETA 0.6s  HPCL/h1_fy2026_27
+
+ HPCL/h1_fy2026_27   unconstrained margin 2,402.0 USD MM/yr; the optimum wants 31.9 t S/day at its peak month
+   tightness limit tS/d margin lost  | gain MM/yr: train +10%  PZ-MDEA Sulfinol-M | first-fill solvent MM (loading 0.2-0.4)  payback, months (PZ / sulfolane)
+         1.0       31.9        -0.0  |                  -0.0     -0.0       -0.0 | PZ 1.4-4.0, sulfolane 0.8-1.8   n/a / n/a  (worst-case fill)
+         0.9       28.7        25.4  |                  24.1     25.4       25.4 | PZ 1.3-3.6, sulfolane 0.7-1.6   1.7 / 0.7  (worst-case fill)
+         0.8       25.5        53.2  |                  22.3     53.2       53.2 | PZ 1.2-3.2, sulfolane 0.6-1.4   0.7 / 0.3  (worst-case fill)
+         0.7       22.3        81.3  |                  19.6     55.2       81.3 | PZ 1.0-2.8, sulfolane 0.5-1.2   0.6 / 0.2  (worst-case fill)
+[decks] #################### 9/9 100% elapsed 5.2s ETA 0.0s  CPCL/h1_fy2026_27
+
+ CPCL/h1_fy2026_27   unconstrained margin 1,298.8 USD MM/yr; the optimum wants 31.9 t S/day at its peak month
+   tightness limit tS/d margin lost  | gain MM/yr: train +10%  PZ-MDEA Sulfinol-M | first-fill solvent MM (loading 0.2-0.4)  payback, months (PZ / sulfolane)
+         1.0       31.9        -0.0  |                  -0.0     -0.0       -0.0 | PZ 1.4-4.0, sulfolane 0.8-1.8   n/a / n/a  (worst-case fill)
+         0.9       28.7        19.8  |                  18.7     19.8       19.8 | PZ 1.3-3.6, sulfolane 0.7-1.6   2.2 / 1.0  (worst-case fill)
+         0.8       25.5        41.2  |                  17.1     41.2       41.2 | PZ 1.2-3.2, sulfolane 0.6-1.4   0.9 / 0.4  (worst-case fill)
+         0.7       22.3        62.5  |                  14.9     42.1       62.5 | PZ 1.0-2.8, sulfolane 0.5-1.2   0.8 / 0.2  (worst-case fill)
+
+ consistency: 189/189 checks passed
+Done in 9.1s.

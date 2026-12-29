@@ -1,0 +1,15 @@
+{
+  "_note": "EIA Refinery Capacity Report 2026, Table 1 'Number and Capacity of Operable Petroleum Refineries by PAD District and State as of January 1, 2026' (refcap26.pdf), values read from the PDF text (grade A). Used only to reconcile the database against the publication's own totals.",
+  "source": "https://www.eia.gov/petroleum/refinerycapacity/refcap26.pdf",
+  "grade": "A",
+  "as_of": "2026-01-01",
+  "padd": {
+    "I":   {"refineries": 8,  "operating": 7,  "idle": 1, "cdu_calendar_day": [928300, 896300, 32000],     "cdu_stream_day": [982900, 947900, 35000]},
+    "II":  {"refineries": 25, "operating": 25, "idle": 0, "cdu_calendar_day": [4282670, 4282670, 0],       "cdu_stream_day": [4514939, 4514939, 0]},
+    "III": {"refineries": 58, "operating": 58, "idle": 0, "cdu_calendar_day": [9876563, 9876563, 0],       "cdu_stream_day": [10420397, 10420397, 0]},
+    "IV":  {"refineries": 15, "operating": 15, "idle": 0, "cdu_calendar_day": [653089, 653089, 0],         "cdu_stream_day": [705800, 705800, 0]},
+    "V":   {"refineries": 24, "operating": 23, "idle": 1, "cdu_calendar_day": [2419871, 2417871, 2000],    "cdu_stream_day": [2533138, 2528138, 5000]}
+  },
+  "us": {"refineries": 130, "operating": 128, "idle": 2, "cdu_calendar_day": [18160493, 18126493, 34000], "cdu_stream_day": [19157174, 19117174, 40000]},
+  "column_order": "[total operable, operating, idle]"
+}

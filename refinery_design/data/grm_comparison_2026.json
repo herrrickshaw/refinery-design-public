@@ -1,0 +1,31 @@
+{
+  "_note": "Indian refiner GRMs and global margin benchmarks, compiled 2026-11-29 from web-search excerpts and PPAC Ready Reckoner excerpts. NOT read from full primary documents: every row is source grade C until the cited document is read in full. Definitions differ between rows (company GRM vs crack spread vs complex margin); see docs/GRM_COMPARISON_2026.md.",
+  "compiled": "2026-11-29",
+  "unit": "USD/bbl",
+  "ppac_grm": {
+    "source": "PPAC Monthly Ready Reckoner Nov 2026 (data for Oct 2026) and Sept 2026 edition (data for Aug 2026), Table 'Gross Refining Margins of refineries'. Column reading: the last column is the current-year period (Apr-Sep 2026 / Apr-Jun 2026); the one before is the same period a year earlier. Inferred from consistency with company-reported quarters, not from a column header.",
+    "grade": "C",
+    "fy2025_26": {"IOCL": null, "BPCL": 11.74, "HPCL": 8.79, "CPCL": 9.28, "MRPL": null, "NRL": 29.20, "Singapore": 6.53},
+    "h1_fy2026_27_apr_sep_2026": {"IOCL": null, "BPCL": 36.90, "HPCL": 27.89, "CPCL": 14.34, "MRPL": null, "NRL": 35.25},
+    "q1_fy2026_27_apr_jun_2026": {"BPCL": 41.41, "HPCL": 23.80, "CPCL": 8.78, "NRL": 43.04},
+    "notes": ["IOCL stopped publishing GRM from Q4 FY2025-26 and MRPL from Q2 FY2025-26 (PPAC footnote).", "NRL figures include excise-duty benefit (PPAC footnote).", "BPCL includes BORL since 2022-23 (PPAC footnote)."]
+  },
+  "company_reported_q2_fy2026_27_jul_sep_2026": {
+    "BPCL": {"grm": 32.53, "basis": "headline; excludes SAED and roads/infrastructure cess introduced March 2026", "net_of_levies_approx": 14.0, "source": "https://www.plindia.com/pl-research/bharat-petroleum-corporation-bpcl-in-q2fy27-result-update-grm-moderates-qoq-on-high-freight-costs-accumulate/", "also": "https://dailypioneer.com/india/ioc-bpcl-hpcl-clock-rs-30106-crore-in-q2-profit", "grade": "C"},
+    "HPCL": {"grm": 32.15, "year_ago": 8.80, "source": "https://insights.dsij.in/dsijarticledetail/hpcl-q2fy27-net-profit-falls-6-to-rs-3625-crore-despite-fourfold-jump-in-refining-margins-60149", "grade": "C", "caveat": "one source labels 27.89 as the quarter; PPAC shows 27.89 as H1, which fits 32.15 with Q1 23.80"},
+    "CPCL": {"grm": 20.41, "year_ago": 9.04, "source": "https://www.psuconnect.in/financial/cpcl-posts-strong-q2-profit-declares-25-interim-dividend", "grade": "C"},
+    "NRL": {"grm": null, "derived_equal_weight_estimate": 27.5, "derivation": "2*H1 - Q1 = 2*35.25 - 43.04", "grade": "derived"},
+    "Reliance_O2C": {"grm": null, "o2c_ebitda_inr_crore": 25203, "diesel_crack": 65.8, "atf_crack": 59.3, "source": "https://www.multibagg.ai/market-pulse/articles/reliance-o2c-ebitda-fuel-cracks-ppt-cmvvm67m500o62klzdqzn2pep", "grade": "C", "caveat": "no per-barrel GRM found"},
+    "IOC": {"grm": null}, "MRPL": {"grm": null}, "Nayara": {"grm": null}
+  },
+  "global_benchmarks": [
+    {"region": "Singapore", "measure": "PPAC-reported GRM FY2025-26", "value": 6.53, "source": "PPAC Ready Reckoner FY2025-26", "grade": "C"},
+    {"region": "Singapore", "measure": "GRM average FY27 to date (Jefferies snippet)", "value": 15.2, "source": "https://www.newkerala.com/news/a/refining-margins-likely-stay-elevated-through-fy27-as-895.htm", "grade": "C", "caveat": "secondary snippet, unverified"},
+    {"region": "US Gulf Coast", "measure": "Worley/EIA coking margin Oct 2026", "value": 32.56, "sep_2026": 44.25, "oct_2025": 18.71, "source": "Worley Consulting PACE refining margins (OGJ, 2026-11-06)", "grade": "C"},
+    {"region": "US Gulf Coast", "measure": "Worley/EIA cracking margin Oct 2026", "value": 26.72, "sep_2026": 33.92, "oct_2025": 13.85, "source": "same", "grade": "C"},
+    {"region": "New York Harbor", "measure": "3-2-1 crack, week to 2026-11-13", "value": 36.94, "sep_2026_monthly_avg": 68.23, "source": "https://globaloilshock.com/en/data/crack-spread-chart (own calculation from EIA spot prices)", "grade": "C"},
+    {"region": "US benchmark", "measure": "3-2-1 crack 2026-11-25", "value": 38.51, "source": "https://rbnenergy.com/market-data/3-2-1-crack-spread", "grade": "C"},
+    {"region": "Europe", "measure": "ECB: average crack since Feb 2022, petrol / diesel", "value": [14, 28], "pre_2022_avg_2004_2021": 10, "source": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202607_05~d82730508f.en.html", "grade": "B"}
+  ],
+  "excluded": ["Worley rows for PADD 2/3/5 3:2:1 and Rotterdam 5:3:2 (units unclear in the extracted text)", "IOC Q1 FY27 '$36' (single unverified snippet)", "IOC $10.6 (July-September 2025 quarter, not 2026)"]
+}

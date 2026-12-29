@@ -1,0 +1,6 @@
+{"_note": "Transcribed numbers only (no text) from Honeywell UOP, 'Refinery of the Future: Advances in Crude to Chemicals', Digital Refining article 1002610, 8 April 2021, Table 5, supplied by the user as a PDF and read in full. Grade A for these values; the study is licensor-authored (vendor case), prices are the study's own, capex is only given as a percentage of the base case.",
+ "cases": {"1": {"capex_pct_of_base": 110, "ncm_musd_yr": 583, "ncm_usd_bbl": 3, "npv_musd": 3845, "incr_irr_pct": 24.1},
+           "2": {"capex_pct_of_base": 151, "ncm_musd_yr": 1650, "ncm_usd_bbl": 10, "npv_musd": 8444, "incr_irr_pct": 13.5},
+           "3": {"capex_pct_of_base": 222, "ncm_musd_yr": 4105, "ncm_usd_bbl": 25, "npv_musd": 21436, "incr_irr_pct": 16.6},
+           "4": {"capex_pct_of_base": 242, "ncm_musd_yr": 4727, "ncm_usd_bbl": 29, "npv_musd": 24547, "incr_irr_pct": 15.6}},
+ "text_claims": {"case3_vs_case2_ncm_musd_yr": 2550, "case3_vs_case2_npv_musd": 13000}}

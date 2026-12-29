@@ -1,0 +1,30 @@
+{
+  "_note": "Benchmark crude series and reference-slate recipe for calibrating the planning deck to reported GRMs. GRM values themselves are read from grm_comparison_2026.json (single source of truth). All grade C: search excerpts of PPAC Ready Reckoner editions, not full documents.",
+  "compiled": "2026-11-29",
+  "reference_slate": {
+    "recipe": "PPAC Indian basket formula (Table 8.1 note, via india_refineries.json): 75.62% sour (average of Oman and Dubai) + 24.38% sweet (Brent Dated). Assay stand-ins: Upper Zakum for the sour component, Azeri BTC for the sweet component. Volume fractions.",
+    "volume_fractions": {"upper_zakum": 0.7562, "azeri_btc": 0.2438},
+    "caveat": "Upper Zakum and Azeri BTC are the closest assays in the repo, not the actual Oman/Dubai/Brent Dated grades; refiners' real slates differ."
+  },
+  "benchmark_usd_bbl": {
+    "indian_basket_fy2025_26_flat": 70.99,
+    "indian_basket_monthly_2026": {"2026-04": 114.48, "2026-05": 106.23, "2026-06": 83.22, "2026-07": 82.04, "2026-08": 90.19, "2026-09": 116.09},
+    "brent_monthly_2026": {"2026-07": 83.41, "2026-08": 90.84, "2026-09": 116.77},
+    "sources": {
+      "2026-04..06": "crude_sourcing.json basket_2026_monthly_usd_bbl (PPAC)",
+      "2026-07": "PPAC Monthly Ready Reckoner Sept 2026 edition text: basket $90.19 in Aug 2026 'as against $82.04 in July'; Brent $90.84 vs $83.41",
+      "2026-08": "same edition", "2026-09": "PPAC Monthly Ready Reckoner Oct 2026 edition text: basket $116.09, Brent $116.77",
+      "fy2025_26": "PPAC Ready Reckoner FY2025-26: Indian basket 70.99 (annual average; monthly values not obtained, so flat)"
+    },
+    "grade": "C"
+  },
+  "reported_independent_cracks_usd_bbl": {
+    "reliance_o2c_q2_fy27": {"diesel": 65.8, "atf": 59.3, "source": "Reliance Q2 FY27 results coverage (multibagg.ai), grade C", "months": ["2026-07", "2026-08", "2026-09"]},
+    "ecb_average_since_feb_2022": {"petrol": 14, "diesel": 28, "source": "ECB Economic Bulletin 7/2026 box, Europe", "grade": "B"}
+  },
+  "periods": {
+    "fy2025_26": {"months": ["2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03"]},
+    "q2_fy2026_27": {"months": ["2026-07", "2026-08", "2026-09"]},
+    "h1_fy2026_27": {"months": ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09"]}
+  }
+}
